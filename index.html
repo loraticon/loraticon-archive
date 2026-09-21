@@ -6,6 +6,7 @@
   <title>로라티콘 아카이브 | 노션 템플릿·꾸미기 자료 모음</title>
   <meta name="description" content="로라티콘의 노션 템플릿, 꾸미기 세트와 네이버 블로그 활용 글을 한곳에서 찾아보세요.">
   <meta property="og:site_name" content="로라티콘">
+  <meta name="author" content="로라티콘">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://archive.loraticon.com/">
   <meta property="og:type" content="website">
@@ -15,6 +16,9 @@
   <meta property="og:url" content="https://archive.loraticon.com/">
   <meta property="og:image" content="https://archive.loraticon.com/images/profile/loraticon.webp">
   <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="로라티콘 아카이브 | 노션 템플릿·꾸미기 자료 모음">
+  <meta name="twitter:description" content="로라티콘의 노션 템플릿, 꾸미기 세트와 네이버 블로그 활용 글을 한곳에서 찾아보세요.">
+  <meta name="twitter:image" content="https://archive.loraticon.com/images/profile/loraticon.webp">
   <link rel="icon" type="image/x-icon" sizes="32x32" href="/favicon.ico?v=2">
   <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=2">
   <style>
@@ -58,6 +62,7 @@
 
     .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .card { background: #ffffff; border-radius: 20px; padding: 12px; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.04); transition: transform 0.2s ease, box-shadow 0.2s; display: flex; flex-direction: column; text-decoration: none; }
+    .card[hidden] { display: none; }
     .card:active { transform: scale(0.96); }
     
     /* 💡 수정된 부분: 썸네일 영역 (모바일 찌그러짐 방지) */
@@ -110,7 +115,7 @@
   <div class="app-container">
     
     <div class="profile-section">
-<img width="500" height="500" loading="eager" fetchpriority="high" decoding="async" src="./images/profile/loraticon.webp" onerror="this.src='https://via.placeholder.com/150'" alt="프로필" class="profile-img">
+<img width="500" height="500" loading="eager" fetchpriority="high" decoding="async" src="./images/profile/loraticon.webp" alt="로라티콘 프로필" class="profile-img">
       <h1 class="profile-name">로라티콘 아카이브</h1>
       <p class="profile-desc">
         평범한 노션을 나만의 특별한 공간으로 만들어 보세요.
@@ -120,11 +125,134 @@
     <div class="chip-container" tabindex="0" aria-label="메인 메뉴. 가로로 스크롤할 수 있습니다.">
       <a href="/?category=template" id="tab-template" class="chip active">📂 무료 템플릿</a>
       <a href="/?category=deco" id="tab-deco" class="chip inactive">✨ 노션 꾸미기 세트</a>
-      <a href="blog/index.html" class="chip inactive">📝 블로그 글</a>
+      <a href="/blog/" class="chip inactive">📝 블로그 글</a>
       <a href="about.html" class="chip inactive">👋 로라티콘 소개</a>
     </div>
 
-    <div class="card-grid" id="itemGrid"></div>
+    <div class="card-grid" id="itemGrid">
+      <a href="detail_to_do_list.html" class="card" data-category="template">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/template/to-do-list/to-do-list.webp" alt="투두리스트" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-template">템플릿</span>
+        <h2 class="card-title">투두리스트</h2>
+        <p class="card-desc">여러 프로젝트의 할일을 한 곳에서 관리할 수 있는 투두리스트</p>
+      </a>
+      <a href="detail_research_note.html" class="card" data-category="template">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/template/research-note/research-note.webp" alt="연구 노트" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-template">템플릿</span>
+        <h2 class="card-title">연구 노트</h2>
+        <p class="card-desc">연구생과 함께 만든 연구일지 시스템</p>
+      </a>
+      <a href="detail_100_day_challenge.html" class="card" data-category="template">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/template/100-day-challenge/100-day-challenge.webp" alt="100일 챌린지" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-template">템플릿</span>
+        <h2 class="card-title">100일 챌린지</h2>
+        <p class="card-desc">일상의 작은 실천을 쌓는 100일 챌린지</p>
+      </a>
+      <a href="detail_routine_planner.html" class="card" data-category="template">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/template/routine-planner/routine-planner.webp" alt="루틴 계획표" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-template">템플릿</span>
+        <h2 class="card-title">루틴 계획표</h2>
+        <p class="card-desc">시간표와 그날의 기록을 남길 수 있는 루틴 플래너</p>
+      </a>
+      <a href="detail_collect_happiness.html" class="card" data-category="template">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/template/collect-happiness/collect-happiness.webp" alt="행복 줍줍 노트" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-template">템플릿</span>
+        <h2 class="card-title">행복 줍줍 노트</h2>
+        <p class="card-desc">오늘의 행복을 간단하게 작성할 수 있는 감사 일기</p>
+      </a>
+      <a href="detail_daily_pick.html" class="card" data-category="template">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/template/daily-pick/daily-pick.webp" alt="데일리 픽" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-template">템플릿</span>
+        <h2 class="card-title">데일리 픽</h2>
+        <p class="card-desc">가볍게 쓸 수 있는 일기 다이어리</p>
+      </a>
+      <a href="detail_year_end_review.html" class="card" data-category="template">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/template/year-end-review/year-end-review.webp" alt="연말 회고록" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-template">템플릿</span>
+        <h2 class="card-title">연말 회고록</h2>
+        <p class="card-desc">연말결산으로 한 해를 차분하게 정리</p>
+      </a>
+      <a href="detail_cherryday_diary.html" class="card" data-category="deco">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/deco/cherry-day-dairy/cherry-day-dairy.webp" alt="체리 데이 다이어리" class="card-img">
+        </div>
+        <span class="card-badge badge-deco">꾸미기</span>
+        <h2 class="card-title">체리 데이 다이어리</h2>
+        <p class="card-desc">따뜻한 체크깅엄 패턴과 체리 테마 세트</p>
+      </a>
+      <a href="detail_spring_flower.html" class="card" data-category="deco">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/deco/spring-flower/spring-flower.webp" alt="봄꽃 하늘" class="card-img">
+        </div>
+        <span class="card-badge badge-deco">꾸미기</span>
+        <h2 class="card-title">봄꽃 하늘</h2>
+        <p class="card-desc">푸른 하늘에 꽃잎이 흩날리는 테마 세트</p>
+      </a>
+      <a href="detail_snow_days.html" class="card" data-category="deco">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/deco/snow-days/snow-days.webp" alt="몽글몽글 스노우 데이즈" class="card-img">
+        </div>
+        <span class="card-badge badge-deco">꾸미기</span>
+        <h2 class="card-title">몽글몽글 스노우 데이즈</h2>
+        <p class="card-desc">흰 눈이 내리는 몽글몽글한 테마 세트</p>
+      </a>
+      <a href="detail_collect_happiness2.html" class="card" data-category="deco">
+        <div class="card-img-wrapper">
+          <img width="1080" height="1080" loading="lazy" decoding="async" src="./images/deco/collect-happiness2/collect-happiness2.webp" alt="행복 줍줍 노트" class="card-img">
+        </div>
+        <span class="card-badge badge-deco">꾸미기</span>
+        <h2 class="card-title">행복 줍줍 노트</h2>
+        <p class="card-desc">초록초록한 세잎클로버 테마 세트</p>
+      </a>
+      <a href="detail_animal_crossing.html" class="card" data-category="deco">
+        <div class="card-img-wrapper">
+          <img width="773" height="773" loading="lazy" decoding="async" src="./images/blog/224187825620.webp" alt="모동숲 꾸미기 세트" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-deco">꾸미기</span>
+        <h2 class="card-title">모동숲 꾸미기 세트</h2>
+        <p class="card-desc">섬꾸하듯 노션을 꾸미는 무료 테마 세트</p>
+      </a>
+      <a href="detail_animal_crossing_spring.html" class="card" data-category="deco">
+        <div class="card-img-wrapper">
+          <img width="773" height="773" loading="lazy" decoding="async" src="./images/deco/animal-crossing-spring/acnh_notion_spring_aesthetic_theme.webp" alt="모동숲 봄 꾸미기 세트" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-deco">꾸미기</span>
+        <h2 class="card-title">모동숲 봄 꾸미기 세트</h2>
+        <p class="card-desc">벚꽃과 봄꽃으로 꾸미는 무료 테마 세트</p>
+      </a>
+      <a href="detail_animal_crossing_summer.html" class="card" data-category="deco">
+        <div class="card-img-wrapper">
+          <img width="773" height="773" loading="lazy" decoding="async" src="./images/deco/animal-crossing-summer/acnh_notion_summer_aesthetic_theme.webp" alt="모동숲 여름 꾸미기 세트" class="card-img">
+          <div class="price-badge price-free">FREE</div>
+        </div>
+        <span class="card-badge badge-deco">꾸미기</span>
+        <h2 class="card-title">모동숲 여름 꾸미기 세트</h2>
+        <p class="card-desc">시원한 여름 바다로 꾸미는 무료 테마 세트</p>
+      </a>
+    </div>
 
   </div>
 
@@ -154,189 +282,25 @@
   </script>
 
   <script>
-    const items = [
-      {
-        id: 1,
-        category: 'template',
-        title: '투두리스트',
-        desc: '여러 프로젝트의 할일을 한 곳에서 관리할 수 있는 투두리스트',
-        image: './images/template/to-do-list/to-do-list.webp',
-        isFree: true,
-        pageUrl: 'detail_to_do_list.html' 
-      },
-      {
-        id: 2,
-        category: 'template',
-        title: '연구 노트',
-        desc: '연구생과 함께 만든 연구일지 시스템',
-        image: './images/template/research-note/research-note.webp',
-        isFree: true, 
-        pageUrl: 'detail_research_note.html'
-      },
-      {
-        id: 3,
-        category: 'template',
-        title: '100일 챌린지',
-        desc: '일상의 작은 실천을 쌓는 100일 챌린지',
-        image: "./images/template/100-day-challenge/100-day-challenge.webp",
-        isFree: true, 
-        pageUrl: 'detail_100_day_challenge.html'
-      },
-      {
-        id: 4,
-        category: 'template',
-        title: '루틴 계획표',
-        desc: '시간표와 그날의 기록을 남길 수 있는 루틴 플래너',
-        image: './images/template/routine-planner/routine-planner.webp',
-        isFree: true, 
-        pageUrl: 'detail_routine_planner.html'
-      },
-      {
-        id: 5,
-        category: 'template',
-        title: '행복 줍줍 노트',
-        desc: '오늘의 행복을 간단하게 작성할 수 있는 감사 일기',
-        image: './images/template/collect-happiness/collect-happiness.webp',
-        isFree: true, 
-        pageUrl: 'detail_collect_happiness.html'
-      },
-      {
-        id: 6,
-        category: 'template',
-        title: '데일리 픽',
-        desc: '가볍게 쓸 수 있는 일기 다이어리',
-        image: './images/template/daily-pick/daily-pick.webp',
-        isFree: true,
-        pageUrl: 'detail_daily_pick.html'
-      },
-      {
-        id: 7,
-        category: 'template',
-        title: '연말 회고록',
-        desc: '연말결산으로 한 해를 차분하게 정리',
-        image: './images/template/year-end-review/year-end-review.webp',
-        isFree: true, 
-        pageUrl: 'detail_year_end_review.html'
-      },
-      {
-        id: 10,
-        category: 'deco',
-        title: '체리 데이 다이어리',
-        desc: '따뜻한 체크깅엄 패턴과 체리 테마 세트',
-        image: './images/deco/cherry-day-dairy/cherry-day-dairy.webp',
-        pageUrl: 'detail_cherryday_diary.html'
-      },
-      {
-        id: 11,
-        category: 'deco',
-        title: '봄꽃 하늘',
-        desc: '푸른 하늘에 꽃잎이 흩날리는 테마 세트',
-        image: './images/deco/spring-flower/spring-flower.webp',
-        pageUrl: 'detail_spring_flower.html'
-      },
-      {
-        id: 12,
-        category: 'deco',
-        title: '몽글몽글 스노우 데이즈',
-        desc: '흰 눈이 내리는 몽글몽글한 테마 세트',
-        image: './images/deco/snow-days/snow-days.webp',
-        pageUrl: 'detail_snow_days.html'
-      },
-     {
-        id: 13,
-        category: 'deco',
-        title: '행복 줍줍 노트',
-        desc: '초록초록한 세잎클로버 테마 세트',
-        image: './images/deco/collect-happiness2/collect-happiness2.webp',
-        pageUrl: 'detail_collect_happiness2.html'
-       },
-      {
-        id: 14,
-        category: 'deco',
-        title: '모동숲 꾸미기 세트',
-        desc: '섬꾸하듯 노션을 꾸미는 무료 테마 세트',
-        image: './images/blog/224187825620.webp',
-        isFree: true,
-        pageUrl: 'detail_animal_crossing.html'
-      },
-      {
-        id: 15,
-        category: 'deco',
-        title: '모동숲 봄 꾸미기 세트',
-        desc: '벚꽃과 봄꽃으로 꾸미는 무료 테마 세트',
-        image: './images/deco/animal-crossing-spring/acnh_notion_spring_aesthetic_theme.webp',
-        isFree: true,
-        pageUrl: 'detail_animal_crossing_spring.html'
-      },
-      {
-        id: 16,
-        category: 'deco',
-        title: '모동숲 여름 꾸미기 세트',
-        desc: '시원한 여름 바다로 꾸미는 무료 테마 세트',
-        image: './images/deco/animal-crossing-summer/acnh_notion_summer_aesthetic_theme.webp',
-        isFree: true,
-        pageUrl: 'detail_animal_crossing_summer.html'
-      }
-     ];
-
-    // 변경된 부분: sessionStorage를 확인하여 마지막 상태를 불러옵니다. 없으면 'template' 적용.
-    const requestedCategory = new URLSearchParams(window.location.search).get('category');
-    let currentCategory = ['template', 'deco'].includes(requestedCategory)
-      ? requestedCategory
-      : (sessionStorage.getItem('lastCategory') || 'template');
-
+    // Cards are present in the initial HTML. JavaScript only filters them.
+    const cards = [...document.querySelectorAll('#itemGrid .card')];
+    const tabs = [...document.querySelectorAll('#tab-template, #tab-deco')];
+    function savedCategory() {
+      try { return sessionStorage.getItem('lastCategory'); } catch { return null; }
+    }
     function setCategory(category) {
-      currentCategory = category;
-      // 변경된 부분: 탭을 클릭할 때마다 현재 상태를 sessionStorage에 저장합니다.
-      sessionStorage.setItem('lastCategory', category);
-
-      const tabTemplate = document.getElementById('tab-template');
-      const tabDeco = document.getElementById('tab-deco');
-      
-      if (category === 'template') {
-        tabTemplate.className = 'chip active';
-        tabDeco.className = 'chip inactive';
-      } else {
-        tabDeco.className = 'chip active';
-        tabTemplate.className = 'chip inactive';
-      }
-      renderGrid();
-    }
-
-    function renderGrid() {
-      const grid = document.getElementById('itemGrid');
-      grid.innerHTML = '';
-      const filteredItems = items.filter(item => item.category === currentCategory);
-
-      filteredItems.forEach(item => {
-        const badgeClass = item.category === 'template' ? 'badge-template' : 'badge-deco';
-        const typeText = item.category === 'template' ? '템플릿' : '꾸미기';
-        
-        // 라벨 공백 처리 로직 (isFree가 true나 false가 아니면 빈 문자열)
-        let priceBadgeHTML = '';
-        if (item.isFree === true) {
-          priceBadgeHTML = `<div class="price-badge price-free">FREE</div>`;
-        } else if (item.isFree === false) {
-          priceBadgeHTML = `<div class="price-badge price-paid">PREMIUM</div>`;
-        }
-
-        const cardHTML = `
-          <a href="${item.pageUrl}" class="card">
-            <div class="card-img-wrapper">
-<img width="1080" height="1080" loading="lazy" decoding="async" src="${item.image}" alt="${item.title}" class="card-img">
-              ${priceBadgeHTML}
-            </div>
-            <span class="card-badge ${badgeClass}">${typeText}</span>
-            <h2 class="card-title">${item.title}</h2>
-            <p class="card-desc">${item.desc}</p>
-          </a>
-        `;
-        grid.innerHTML += cardHTML;
+      const selected = ['template', 'deco'].includes(category) ? category : 'template';
+      cards.forEach(card => { card.hidden = card.dataset.category !== selected; });
+      tabs.forEach(tab => {
+        const active = tab.id === 'tab-' + selected;
+        tab.className = 'chip ' + (active ? 'active' : 'inactive');
+        if (active) tab.setAttribute('aria-current', 'page');
+        else tab.removeAttribute('aria-current');
       });
+      try { sessionStorage.setItem('lastCategory', selected); } catch {}
     }
-
-    // 변경된 부분: 단순 renderGrid() 대신, 저장된 카테고리 탭 버튼 색상까지 맞춰주기 위해 setCategory()를 호출합니다.
-    setCategory(currentCategory);
+    const requestedCategory = new URLSearchParams(window.location.search).get('category');
+    setCategory(requestedCategory || savedCategory());
 
     const chipContainer = document.querySelector('.chip-container');
     let isDraggingChips = false;
